@@ -18675,5 +18675,35 @@
     "store": "Pichau",
     "price": 2499.99,
     "inStock": false
+  },
+  {
+    "timestamp": "2026-11-29T16:59:14",
+    "date": "29/11/2026 16:59:14",
+    "itemId": "kabum-fonte-corsair-rme-series-rm850e-0816",
+    "containerId": "RM850e",
+    "name": "Fonte CORSAIR RMe Series RM850e",
+    "store": "Kabum",
+    "price": 669.99,
+    "inStock": true
+  },
+  {
+    "timestamp": "2026-11-29T16:59:14",
+    "date": "29/11/2026 16:59:14",
+    "itemId": "terabyte-fonte-corsair-rm850e-850w-4469",
+    "containerId": "RM850e",
+    "name": "Fonte corsair rm850e 850w",
+    "store": "Terabyte",
+    "price": 1149.49,
+    "inStock": false
+  },
+  {
+    "timestamp": "2026-11-29T16:59:14",
+    "date": "29/11/2026 16:59:14",
+    "itemId": "pichau-fonte-corsair-rm850e-850w-4601",
+    "containerId": "RM850e",
+    "name": "Fonte corsair rm850e 850w",
+    "store": "Pichau",
+    "price": 759.99,
+    "inStock": false
   }
 ]
